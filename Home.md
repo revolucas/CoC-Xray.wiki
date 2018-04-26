@@ -7,7 +7,8 @@ The goal of this project is to expand the moddability and features of the engine
 ####Credits:
 **_Disclaimer_**: as its getting very tedious to give people credits for each specific tweak and feature, I will try to list them here instead. Please keep in mind that if you feel left out, just drop me a note and I will gladly add you to below list, provided you are actually an original author.
 
-* Alundaio  
+* Alundaio
+* AxelDominator
 * Avoitishin
 * GSC 
 * KD  
