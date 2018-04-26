@@ -9,7 +9,6 @@ The goal of this project is to expand the moddability and features of the engine
 
 * Alundaio  
 * Avoitishin
-* Darril
 * GSC 
 * KD  
 * Malandrinus  
