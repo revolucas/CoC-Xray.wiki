@@ -6,19 +6,20 @@ The original engine is used in S.T.A.L.K.E.R. Call of Pripyat game released by G
 ####Credits:
 **_Disclaimer_**: as its getting very tedious to give people credits for each specific tweak and feature, I will try to list them here instead. Please keep in mind that if you feel left out, just drop me a note and I will gladly add you to below list, provided you are actually an original author.
 
-* GSC 
-* Nitrocaster   
-* Malandrinus  
 * Alundaio  
-* Swartz27   
-* alpet   
+* Avoitishin
+* Darril
+* GSC 
 * KD  
-* RvP  
-* avbaula
+* Malandrinus  
+* Nitrocaster   
 * Nuor
+* RvP  
+* Shoker
 * Skyloader
 * Surs
-* Darril
-* Avoitishin
+* Swartz27   
 * Xottab-DUTY
+* alpet   
+* avbaula
 * qweasdd136963
