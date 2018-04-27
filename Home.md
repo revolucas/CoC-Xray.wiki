@@ -13,7 +13,8 @@ The goal of this project is to expand the moddability and features of the engine
 * Avoitishin
 * ForserX
 * GSC 
-* KD  
+* KD
+* LostAlphaRus
 * Malandrinus  
 * Nitrocaster   
 * Nuor
