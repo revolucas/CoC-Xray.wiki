@@ -11,6 +11,7 @@ The goal of this project is to expand the moddability and features of the engine
 * Alundaio
 * AxelDominator
 * Avoitishin
+* ForserX
 * GSC 
 * KD  
 * Malandrinus  
