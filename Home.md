@@ -22,7 +22,6 @@ The goal of this project is to expand the moddability and features of the engine
 * RvP  
 * Shoker
 * Skyloader
-* Surs
 * Swartz27   
 * Xottab-DUTY
 * alpet   
