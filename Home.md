@@ -14,6 +14,7 @@ The goal of this project is to expand the moddability and features of the engine
 * ForserX
 * GSC 
 * KD
+* KRodinn
 * LostAlphaRus
 * Malandrinus  
 * Nitrocaster   
